@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Security reports
+bandit-report.json
+
+# IDE
+.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
