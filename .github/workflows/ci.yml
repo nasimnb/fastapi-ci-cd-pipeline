@@ -35,9 +35,10 @@ jobs:
         run: ruff format --check .
 
       - name: Run tests
-        run: python -m pytest  tests/ --verbose \
-                --cov=app --cov-report=term-missing \
-                --cov-fail-under=80
+        run: |
+          python -m pytest  tests/ --verbose \
+            --cov=app --cov-report=term-missing \
+            --cov-fail-under=80
 
       - name: Run Bandit
         run: bandit -r app/
